@@ -9,6 +9,8 @@
 - [Permissions](#Permissions)
   - [Silent messages](#Silent-messages)
 
+---
+
 ## Commands
 
 ### Base command
